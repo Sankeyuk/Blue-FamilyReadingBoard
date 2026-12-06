@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T21:28:01+08:00",
- "fetched_at": "2026-12-06T21:27:54+08:00",
+ "generated_at": "2026-12-06T21:33:19+08:00",
+ "fetched_at": "2026-12-06T21:33:11+08:00",
  "data_through": "2026-12-06",
  "today": {
   "date": "2026-12-06",
   "weekday": 7,
-  "minutes": 6.83,
+  "minutes": 8.17,
   "level": 1,
   "read": true,
   "is_partial": true
@@ -35,9 +35,9 @@
   "days_elapsed": 7,
   "record_days": 7,
   "coverage": 1.0,
-  "total_minutes": 340.37,
-  "total_hours": 5.67,
-  "avg_per_day": 48.62,
+  "total_minutes": 341.7,
+  "total_hours": 5.69,
+  "avg_per_day": 48.81,
   "days_30": 4,
   "days_60": 4,
   "is_partial": false,
@@ -81,7 +81,7 @@
    {
     "date": "2026-12-06",
     "weekday": 7,
-    "minutes": 6.83,
+    "minutes": 8.17,
     "level": 1
    }
   ],
@@ -107,9 +107,9 @@
   "days_elapsed": 6,
   "record_days": 6,
   "coverage": 1.0,
-  "total_minutes": 312.4,
-  "total_hours": 5.21,
-  "avg_per_day": 52.07,
+  "total_minutes": 313.73,
+  "total_hours": 5.23,
+  "avg_per_day": 52.29,
   "days_30": 4,
   "days_60": 4,
   "is_partial": true,
@@ -147,7 +147,7 @@
    {
     "date": "2026-12-06",
     "weekday": 7,
-    "minutes": 6.83,
+    "minutes": 8.17,
     "level": 1
    }
   ],
@@ -167,19 +167,19 @@
  "lifetime": {
   "since": "2023-09-17",
   "first_record": "2024-01-12",
-  "total_hours": 320.34,
+  "total_hours": 320.36,
   "record_days": 482
  },
  "next": {
   "next_milestone_hours": 350,
   "next_milestone_kind": "minor",
-  "hours_to_milestone": 29.66,
+  "hours_to_milestone": 29.64,
   "next_milestone_eta": "2027-01-10",
   "next_milestone_celebration": "第 350 小时：由孩子挑一本新书，晚饭时一家人说说这一阶段最喜欢的一本",
   "next_major_hours": 400,
-  "hours_to_major": 79.66,
+  "hours_to_major": 79.64,
   "next_major_eta": "2027-03-08",
-  "pace_hours_per_day": 0.866,
+  "pace_hours_per_day": 0.867,
   "pace_days": 28
  },
  "roadmap": [
@@ -472,7 +472,7 @@
   },
   {
    "month": "2026-12",
-   "cum_hours": 320.34
+   "cum_hours": 320.36
   }
  ],
  "levels_by_year": {
@@ -1557,7 +1557,7 @@
    81.3,
    81.3,
    17.6,
-   6.8,
+   8.2,
    null,
    null,
    null,
@@ -1597,7 +1597,7 @@
    "days_30": 23
   },
   "2026": {
-   "total_hours": 262.33,
+   "total_hours": 262.35,
    "record_days": 318,
    "days_30": 251
   }
