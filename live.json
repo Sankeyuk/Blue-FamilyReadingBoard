@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T21:44:29+08:00",
- "fetched_at": "2026-12-07T21:44:23+08:00",
+ "generated_at": "2026-12-07T21:54:58+08:00",
+ "fetched_at": "2026-12-07T21:54:52+08:00",
  "data_through": "2026-12-07",
  "today": {
   "date": "2026-12-07",
   "weekday": 1,
-  "minutes": 37.45,
+  "minutes": 45.02,
   "level": 2,
   "read": true,
   "is_partial": true
@@ -23,7 +23,7 @@
    "days": 76,
    "from": "2026-09-23",
    "to": "2026-12-07",
-   "hours": 73.08
+   "hours": 73.21
   }
  },
  "week": {
@@ -35,9 +35,9 @@
   "days_elapsed": 1,
   "record_days": 1,
   "coverage": 1.0,
-  "total_minutes": 37.45,
-  "total_hours": 0.62,
-  "avg_per_day": 37.45,
+  "total_minutes": 45.02,
+  "total_hours": 0.75,
+  "avg_per_day": 45.02,
   "days_30": 1,
   "days_60": 0,
   "is_partial": true,
@@ -45,7 +45,7 @@
    {
     "date": "2026-12-07",
     "weekday": 1,
-    "minutes": 37.45,
+    "minutes": 45.02,
     "level": 2
    }
   ],
@@ -71,9 +71,9 @@
   "days_elapsed": 7,
   "record_days": 7,
   "coverage": 1.0,
-  "total_minutes": 379.6,
-  "total_hours": 6.33,
-  "avg_per_day": 54.23,
+  "total_minutes": 387.17,
+  "total_hours": 6.45,
+  "avg_per_day": 55.31,
   "days_30": 6,
   "days_60": 4,
   "is_partial": true,
@@ -117,7 +117,7 @@
    {
     "date": "2026-12-07",
     "weekday": 1,
-    "minutes": 37.45,
+    "minutes": 45.02,
     "level": 2
    }
   ],
@@ -137,19 +137,19 @@
  "lifetime": {
   "since": "2023-09-17",
   "first_record": "2024-01-12",
-  "total_hours": 321.46,
+  "total_hours": 321.59,
   "record_days": 483
  },
  "next": {
   "next_milestone_hours": 350,
   "next_milestone_kind": "minor",
-  "hours_to_milestone": 28.54,
+  "hours_to_milestone": 28.41,
   "next_milestone_eta": "2027-01-09",
   "next_milestone_celebration": "第 350 小时：由孩子挑一本新书，晚饭时一家人说说这一阶段最喜欢的一本",
   "next_major_hours": 400,
-  "hours_to_major": 78.54,
-  "next_major_eta": "2027-03-08",
-  "pace_hours_per_day": 0.87,
+  "hours_to_major": 78.41,
+  "next_major_eta": "2027-03-07",
+  "pace_hours_per_day": 0.875,
   "pace_days": 28
  },
  "roadmap": [
@@ -222,7 +222,7 @@
    "reached": null,
    "days_since_prev": null,
    "is_next": false,
-   "eta": "2027-03-08",
+   "eta": "2027-03-07",
    "celebration": "第 400 小时：由孩子挑一本新书，再拍一张「我们读了 400 小时」的全家合照"
   },
   {
@@ -231,7 +231,7 @@
    "reached": null,
    "days_since_prev": null,
    "is_next": false,
-   "eta": "2027-05-04",
+   "eta": "2027-05-03",
    "celebration": "第 450 小时：由孩子挑一本新书，晚饭时一家人说说这一阶段最喜欢的一本"
   },
   {
@@ -240,7 +240,7 @@
    "reached": null,
    "days_since_prev": null,
    "is_next": false,
-   "eta": "2027-07-01",
+   "eta": "2027-06-29",
    "celebration": "第 500 小时：由孩子挑一本新书，再拍一张「我们读了 500 小时」的全家合照"
   }
  ],
@@ -442,7 +442,7 @@
   },
   {
    "month": "2026-12",
-   "cum_hours": 321.46
+   "cum_hours": 321.59
   }
  ],
  "levels_by_year": {
@@ -1528,7 +1528,7 @@
    81.3,
    17.6,
    36.6,
-   37.5,
+   45.0,
    null,
    null,
    null,
@@ -1567,7 +1567,7 @@
    "days_30": 23
   },
   "2026": {
-   "total_hours": 263.45,
+   "total_hours": 263.58,
    "record_days": 319,
    "days_30": 253
   }
