@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T22:05:50+08:00",
- "fetched_at": "2026-12-22T22:05:41+08:00",
+ "generated_at": "2026-12-22T22:32:48+08:00",
+ "fetched_at": "2026-12-22T22:32:34+08:00",
  "data_through": "2026-12-22",
  "today": {
   "date": "2026-12-22",
   "weekday": 2,
-  "minutes": 60.93,
+  "minutes": 60.87,
   "level": 3,
   "read": true,
   "is_partial": true
@@ -35,9 +35,9 @@
   "days_elapsed": 2,
   "record_days": 2,
   "coverage": 1.0,
-  "total_minutes": 157.57,
-  "total_hours": 2.63,
-  "avg_per_day": 78.78,
+  "total_minutes": 157.5,
+  "total_hours": 2.62,
+  "avg_per_day": 78.75,
   "days_30": 2,
   "days_60": 2,
   "is_partial": true,
@@ -51,7 +51,7 @@
    {
     "date": "2026-12-22",
     "weekday": 2,
-    "minutes": 60.93,
+    "minutes": 60.87,
     "level": 3
    }
   ],
@@ -77,9 +77,9 @@
   "days_elapsed": 22,
   "record_days": 22,
   "coverage": 1.0,
-  "total_minutes": 1358.87,
+  "total_minutes": 1358.8,
   "total_hours": 22.65,
-  "avg_per_day": 61.77,
+  "avg_per_day": 61.76,
   "days_30": 20,
   "days_60": 13,
   "is_partial": true,
@@ -213,7 +213,7 @@
    {
     "date": "2026-12-22",
     "weekday": 2,
-    "minutes": 60.93,
+    "minutes": 60.87,
     "level": 3
    }
   ],
