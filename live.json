@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T11:02:59+08:00",
- "fetched_at": "2027-01-02T11:02:53+08:00",
+ "generated_at": "2027-01-02T12:03:20+08:00",
+ "fetched_at": "2027-01-02T12:03:13+08:00",
  "data_through": "2027-01-02",
  "today": {
   "date": "2027-01-02",
   "weekday": 6,
-  "minutes": 22.38,
+  "minutes": 22.82,
   "level": 1,
   "read": true,
   "is_partial": true
@@ -23,7 +23,7 @@
    "days": 102,
    "from": "2026-09-23",
    "to": "2027-01-02",
-   "hours": 97.59
+   "hours": 97.6
   }
  },
  "week": {
@@ -35,9 +35,9 @@
   "days_elapsed": 6,
   "record_days": 6,
   "coverage": 1.0,
-  "total_minutes": 291.43,
+  "total_minutes": 291.87,
   "total_hours": 4.86,
-  "avg_per_day": 48.57,
+  "avg_per_day": 48.64,
   "days_30": 4,
   "days_60": 3,
   "is_partial": true,
@@ -75,7 +75,7 @@
    {
     "date": "2027-01-02",
     "weekday": 6,
-    "minutes": 22.38,
+    "minutes": 22.82,
     "level": 1
    }
   ],
@@ -101,9 +101,9 @@
   "days_elapsed": 2,
   "record_days": 2,
   "coverage": 1.0,
-  "total_minutes": 87.45,
+  "total_minutes": 87.88,
   "total_hours": 1.46,
-  "avg_per_day": 43.73,
+  "avg_per_day": 43.94,
   "days_30": 1,
   "days_60": 1,
   "is_partial": true,
@@ -117,7 +117,7 @@
    {
     "date": "2027-01-02",
     "weekday": 6,
-    "minutes": 22.38,
+    "minutes": 22.82,
     "level": 1
    }
   ],
@@ -137,19 +137,19 @@
  "lifetime": {
   "since": "2023-09-17",
   "first_record": "2024-01-12",
-  "total_hours": 345.94,
+  "total_hours": 345.95,
   "record_days": 508
  },
  "next": {
   "next_milestone_hours": 350,
   "next_milestone_kind": "minor",
-  "hours_to_milestone": 4.06,
+  "hours_to_milestone": 4.05,
   "next_milestone_eta": "2027-01-07",
   "next_milestone_celebration": "第 350 小时：由孩子挑一本新书，晚饭时一家人说说这一阶段最喜欢的一本",
   "next_major_hours": 400,
-  "hours_to_major": 54.06,
+  "hours_to_major": 54.05,
   "next_major_eta": "2027-03-02",
-  "pace_hours_per_day": 0.919,
+  "pace_hours_per_day": 0.92,
   "pace_days": 28
  },
  "roadmap": [
@@ -446,7 +446,7 @@
   },
   {
    "month": "2027-01",
-   "cum_hours": 345.94
+   "cum_hours": 345.95
   }
  ],
  "levels_by_year": {
@@ -1561,7 +1561,7 @@
   ],
   "2027": [
    65.1,
-   22.4,
+   22.8,
    null,
    null,
    null,
